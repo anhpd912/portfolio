@@ -9,8 +9,9 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Phan Đức Anh - Java Back-end Developer",
-  description: "Portfolio of Phan Đức Anh, Java back-end developer building Spring Boot APIs and AI/RAG systems.",
+  title: "Phan Đức Anh - Java Backend Developer",
+  description:
+    "Portfolio of Phan Đức Anh, Java Backend Developer experienced in scalable microservices, high-throughput integration gateways, and distributed event-driven systems at Viettel Telecom.",
   icons: {
     icon: "/favicon-rainbow-text.svg",
   },

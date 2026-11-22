@@ -10,22 +10,32 @@ export type TimelineEntry = {
 
 export const TIMELINE: TimelineEntry[] = [
   {
-    period: "2025 - Present",
-    role: "Fresher Java Backend Developer",
-    org: "FPT Software",
-    meta: "Ha Noi",
+    period: "08/2026 - Present",
+    role: "Backend & Systems Integration Engineer",
+    org: "Viettel Telecom",
+    meta: "Hanoi, Vietnam",
     detail:
-      "Building and maintaining Spring Boot services on client projects, from REST API design through code review to release.",
+      "Developing mission-critical platforms: Starlink Satellite Management Gateway (interfacing with Starlink API V2 & Viettel BSS via Apache CXF SOAP, Kafka, Redis Sentinel) and Counter Verification & Kiosk System (Microservices Façade / ACL, Redis CAS, STOMP WebSocket).",
+    highlight: "Starlink V2 · Apache Kafka · Redis CAS · K8s",
     current: true,
   },
   {
+    period: "11/2025 - 07/2026",
+    role: "Korean Software Engineer (Fresher Program)",
+    org: "FPT Software",
+    meta: "Hanoi, Vietnam",
+    detail:
+      "Engineered enterprise RESTful API services for international Korean client projects within a modular monolithic architecture. Directly collaborated with Korean stakeholders using TOPIK 5 fluency to clarify requirements.",
+    highlight: "FPT Software Academy Scholarship (04/2025)",
+  },
+  {
     period: "2022 - 2026",
-    role: "B.E. Software Engineering",
+    role: "B.S. Software Engineering",
     org: "FPT University Ha Noi",
     meta: "Korean SE specialization",
     detail:
-      "Distributed systems, databases, and software architecture, taught alongside Korean language and business culture.",
-    highlight: "GPA 3.5",
+      "Distributed systems, database architecture, and enterprise software engineering taught alongside Korean language and business culture. Active in JS Club Expertise Department.",
+    highlight: "GPA 3.5 / 4.0 · TOPIK 5 (Score: 201) · TOEIC 750",
   },
   {
     period: "2019 - 2022",

@@ -15,8 +15,8 @@ export function EducationSection() {
             PATH<span className="text-accent-a">.</span>
           </h2>
           <p className="mt-6 mb-0 max-w-[38ch] text-[15px] leading-relaxed text-gray-400">
-            From a physics team in Thái Bình, to software engineering at FPT University, to shipping
-            Java services at FPT Software.
+            From a physics team in Thái Bình, to software engineering at FPT University, to engineering
+            mission-critical gateways and distributed systems at Viettel Telecom.
           </p>
         </Reveal>
 
