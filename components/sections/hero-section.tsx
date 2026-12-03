@@ -1,7 +1,11 @@
 import { Button } from "@/components/ui/button";
+import { ArrowIcon } from "@/components/ui/icons";
 import { HeroProfileCard } from "@/components/sections/hero-profile-card";
+import { getCvHref } from "@/lib/projects";
 
 export function HeroSection() {
+  const cvHref = getCvHref();
+
   return (
     <section id="top" className="grid-bg relative flex min-h-screen items-center overflow-hidden">
       <div
@@ -27,12 +31,16 @@ export function HeroSection() {
             <span className="text-accent-a">.</span>
           </h1>
           <p className="m-0 max-w-[480px] text-base leading-relaxed text-gray-400">
-            I&apos;m Phan Đức Anh, a Java backend developer with 1 year of experience building
-            AI-powered backends with Spring Boot, RAG pipelines, and event-driven architecture.
+            I&apos;m Phan Đức Anh, a Java Backend Developer experienced in architecting scalable
+            microservices, high-throughput integration gateways, and distributed event-driven systems
+            (Kafka, Redis, K8s) at Viettel Telecom.
           </p>
           <div className="mt-2 flex flex-wrap gap-4">
             <Button href="#work" variant="accent">
               View My Work <span className="text-lg">→</span>
+            </Button>
+            <Button href={cvHref} variant="ghost" download external>
+              Download CV <ArrowIcon size={16} />
             </Button>
             <Button href="#contact" variant="ghost">
               <span className="h-2 w-2 rounded-full bg-accent-a" /> Contact Me

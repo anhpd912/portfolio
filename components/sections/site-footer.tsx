@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/button";
 import { GithubIcon, LinkedinIcon, MailIcon, PhoneIcon } from "@/components/ui/icons";
 import { Reveal } from "@/components/ui/reveal";
-import { CONTACT_EMAIL, SOCIAL_LINKS } from "@/lib/projects";
+import { CONTACT_EMAIL, SOCIAL_LINKS, getCvHref } from "@/lib/projects";
 import { scrollToSection } from "@/lib/scroll-to-section";
 
 const MENU_LINKS = [
@@ -20,7 +20,7 @@ const SOCIAL_ICONS = {
 } as const;
 
 export function SiteFooter() {
-  const cvHref = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/cv/${encodeURIComponent("Phan Duc Anh_CV.pdf")}`;
+  const cvHref = getCvHref();
 
   return (
     <footer
@@ -42,8 +42,8 @@ export function SiteFooter() {
             I HELP<span className="text-accent-a">?</span>
           </h2>
           <p className="m-0 max-w-[420px] text-[15px] leading-relaxed text-gray-400">
-            Open to Java Backend roles in Ha Noi. Let&apos;s talk about Spring Boot, RAG systems, or
-            your next backend.
+            Open to Java Backend, Microservices, and Distributed Systems roles in Ha Noi. Let&apos;s
+            talk about Starlink gateways, BSS integration, or your next backend platform.
           </p>
           <Button href={`mailto:${CONTACT_EMAIL}`}>
             {CONTACT_EMAIL} <MailIcon size={18} />
@@ -84,7 +84,13 @@ export function SiteFooter() {
                 {link.label}
               </a>
             ))}
-            <a href={cvHref} download className="text-[15px] text-gray-400 transition-colors hover:text-accent-a">
+            <a
+              href={cvHref}
+              download
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[15px] text-gray-400 transition-colors hover:text-accent-a"
+            >
               Download CV
             </a>
           </div>
