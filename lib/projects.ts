@@ -119,11 +119,11 @@ export const projects: Project[] = [
 
 export const CONTACT_EMAIL = "pdanh.work@gmail.com";
 export const CONTACT_PHONE = "0867806182";
-export const CV_FILENAME = "Phan_Duc_Anh_CV.pdf";
+export const CV_FILENAME = "CV_Java (1).pdf";
 
 export function getCvHref(): string {
   const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-  return `${base}/cv/${CV_FILENAME}`;
+  return `${base}/cv/${encodeURIComponent(CV_FILENAME)}`;
 }
 
 export const SOCIAL_LINKS: { label: string; href: string }[] = [
